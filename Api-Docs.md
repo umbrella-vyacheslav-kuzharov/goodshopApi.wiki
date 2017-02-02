@@ -6,7 +6,6 @@
 https://api.goodsearch.com/api/users
 
 ```
-params:
 {
 "first_name": firstName,
 "last_name": lastName,
