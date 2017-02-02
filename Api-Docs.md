@@ -4,7 +4,9 @@
 
 ~~~~
 https://api.goodsearch.com/api/users
+
 ~~~~
+params:
 ```
 {
   "first_name": firstName,
@@ -13,7 +15,6 @@ https://api.goodsearch.com/api/users
   "password": 123456
 }
 ```
-~~~~
 
 **Response**
 
