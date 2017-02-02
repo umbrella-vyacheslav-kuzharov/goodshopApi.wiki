@@ -7,13 +7,12 @@ https://api.goodsearch.com/api/users
 
 ```
 {
-"first_name": firstName,
-"last_name": lastName,
-"email": email,
-"password": password
+  "first_name": firstName,
+  "last_name": lastName,
+  "email": user@test.com,
+  "password": 123456
 }
 ```
-~~~~
 
 **Response**
 
