@@ -4,7 +4,7 @@
 
 ~~~~
 https://api.goodsearch.com/api/users
-
+~~~~
 ```
 {
   "first_name": firstName,
