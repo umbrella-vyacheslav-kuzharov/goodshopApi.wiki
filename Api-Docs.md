@@ -8,10 +8,10 @@ https://api.goodsearch.com/api/users
 ```
 params:
 {
-first_name: firstName,
-last_name: lastName,
-email: email,
-password: password
+"first_name": firstName,
+"last_name": lastName,
+"email": email,
+"password": password
 }
 ```
 ~~~~
